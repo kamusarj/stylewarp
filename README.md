@@ -58,18 +58,53 @@ Sau khi tải về, tạo thư mục `models/` rồi đặt vào như cấu trú
 
 ### 1. Clone repo
 ```bash
-git clone https://github.com/your-username/gan-based-image-style-transfer.git
-cd gan-based-image-style-transfer
+git clone https://github.com/kamusarj/stylewarp.git
+cd stylewarp
 ```
 
-### 2. Cài thư viện
+### 2. 🐍 Tạo môi trường ảo với Python 3.10 (nếu chưa tạo)
+
+> ⚠️ Đảm bảo bạn đã cài Python 3.10 trước đó.
+
 ```bash
-pip install streamlit tensorflow pillow numpy
+py -3.10 -m venv venv
+```
+
+Kích hoạt môi trường ảo:
+
+- **Windows (PowerShell):**
+
+```powershell
+.\venv\Scripts\activate.ps1
+```
+
+- **Windows (CMD):**
+
+```cmd
+.\venv\Scripts\activate.bat
+```
+hoặc
+```cmd
+.\venv\Scripts\activate
+```
+
+- **macOS/Linux:**
+
+```bash
+source venv/bin/activate
 ```
 
 ---
 
-## ▶️ Chạy ứng dụng
+### 3. 📦 Cài đặt các thư viện phụ thuộc
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+### 4. ▶️ Chạy ứng dụng
 
 ```bash
 streamlit run app.py
