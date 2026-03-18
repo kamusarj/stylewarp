@@ -112,7 +112,7 @@ streamlit run app.py
 
 Mở trình duyệt tại:
 ```
-http://localhost:8501
+http://localhost:8000
 ```
 
 ---
